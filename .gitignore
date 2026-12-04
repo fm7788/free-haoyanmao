@@ -21,3 +21,5 @@ docs/fs-test.json
 shots/
 scripts/__pycache__/
 __pycache__/
+.prisma-composer/
+.alchemy/
